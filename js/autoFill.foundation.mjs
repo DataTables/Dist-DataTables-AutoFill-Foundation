@@ -1,4 +1,4 @@
-/*! AutoFill Foundation styling 3.1.2 for DataTables
+/*! AutoFill Foundation styling 3.1.4 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
